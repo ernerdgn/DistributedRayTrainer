@@ -1,0 +1,11 @@
+# ml framework
+torch>=2.0.0
+torchvision>=0.15.0
+
+# dist. computing
+ray[default]>=2.5.0
+
+# utils
+numpy>=1.24.0
+pydantic>=2.0.0
+tqdm
